@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Vinicius-Santos234/Vinicius-Santos234/main/tema/banner.svg" width="100%" alt="Vinicius Santos — mosaico animado (fan art de Cyberpunk: Edgerunners 2)">
+  <img src="https://raw.githubusercontent.com/Vinicius-Santos234/Vinicius-Santos234/main/tema/banner.svg" width="100%" alt="Vinicius Santos — logo do Samurai em caracteres, com glitch (fan art de Cyberpunk 2077)">
 </p>
 
 <p align="center">

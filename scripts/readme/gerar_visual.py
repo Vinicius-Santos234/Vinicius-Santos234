@@ -90,7 +90,7 @@ def banner(caminho_mosaico):
         f'<g transform="translate(20 56)">{corpo}</g>',
         f'<path d="M20 {H - 10} h60" stroke="{t.CIANO_APAGADO}" stroke-width="2"/>',
     ]
-    return t.svg(W, H, ''.join(p), f, 'Vinicius Santos — mosaico animado (fan art de Cyberpunk: Edgerunners 2)',
+    return t.svg(W, H, ''.join(p), f, 'Vinicius Santos — logo do Samurai em caracteres, com glitch (fan art de Cyberpunk 2077)',
                  extra_css=estilo).replace('</style>', f'</style><defs>{defs}</defs>', 1)
 
 
@@ -271,7 +271,7 @@ def main(mosaico, saida, base='./tema/'):
     def img(nome, largura, alt):
         return f'<img src="{base}{nome}" width="{largura}" alt="{alt}">'
 
-    md = ['<p align="center">', '  ' + img('banner.svg', '100%', 'Vinicius Santos — mosaico animado (fan art de Cyberpunk: Edgerunners 2)'),
+    md = ['<p align="center">', '  ' + img('banner.svg', '100%', 'Vinicius Santos — logo do Samurai em caracteres, com glitch (fan art de Cyberpunk 2077)'),
           '</p>', '', '<p align="center">']
     md += [f'  <a href="#{a}">{img(f"menu-{a}.svg", MENU_W, "IA" if a == "ia" else r.capitalize())}</a>' for a, r in MENU]
     md += ['</p>', '']
