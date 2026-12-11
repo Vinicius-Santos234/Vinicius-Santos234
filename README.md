@@ -47,7 +47,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Vinicius-Santos234/Vinicius-Santos234/main/tema/titulo-contato.svg" width="100%" alt="Contato"><br>
   <a href="mailto:viniciusgsantos234@gmail.com"><img src="https://raw.githubusercontent.com/Vinicius-Santos234/Vinicius-Santos234/main/tema/contato-email.svg" width="200" alt="E-mail"></a>
-  <a href="https://www.linkedin.com/in/vinicius-santos-26a4b5361/"><img src="https://raw.githubusercontent.com/Vinicius-Santos234/Vinicius-Santos234/main/tema/contato-linkedin.svg" width="200" alt="Linkedin"></a>
+  <a href="https://www.linkedin.com/in/vinicius-santos-developer/"><img src="https://raw.githubusercontent.com/Vinicius-Santos234/Vinicius-Santos234/main/tema/contato-linkedin.svg" width="200" alt="Linkedin"></a>
   <a href="https://github.com/Vinicius-Santos234"><img src="https://raw.githubusercontent.com/Vinicius-Santos234/Vinicius-Santos234/main/tema/contato-github.svg" width="200" alt="Github"></a>
 </p>
 
